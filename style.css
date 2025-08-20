@@ -1,0 +1,11 @@
+body { font-family: system-ui, sans-serif; text-align: center; padding: 48px; }
+h1 { margin-bottom: 16px; }
+#result { font-size: 40px; margin: 20px 0 28px; min-height: 1em; }
+button {
+  padding: 10px 20px; font-size: 18px; border: none; border-radius: 10px;
+  background: #444; color: #fff; cursor: pointer;
+}
+button:hover { opacity: 0.9; }
+
+/* オプション：背景色を変えるときのスムーズな演出 */
+body { transition: background-color 0.35s, color 0.35s; }
